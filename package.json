@@ -1,0 +1,26 @@
+{
+  "name": "nasa-space-biology-knowledge-engine",
+  "version": "1.0.0",
+  "description": "AI-powered knowledge engine for NASA space biology publications",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && python app.py",
+    "build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "nasa",
+    "space-biology",
+    "ai",
+    "knowledge-engine",
+    "space-apps"
+  ],
+  "author": "NASA Space Apps Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

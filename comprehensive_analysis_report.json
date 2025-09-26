@@ -1,0 +1,46 @@
+{
+  "comprehensive_analysis_summary": {
+    "total_papers_analyzed": 607,
+    "analysis_timestamp": 1758825305.237277,
+    "research_domains": {
+      "microgravity_research": 311,
+      "general_biology": 92,
+      "cell_biology": 82,
+      "plant_biology": 65,
+      "bone_muscle": 41,
+      "radiation_biology": 7,
+      "immunology": 5,
+      "cardiovascular": 3,
+      "neuroscience": 1
+    },
+    "common_methodologies": {
+      "molecular": 139,
+      "physiological": 110,
+      "experimental": 53,
+      "computational": 32,
+      "observational": 5
+    },
+    "significance_statistics": {
+      "average_significance": 0.08319604612850082,
+      "max_significance": 0.44999999999999996,
+      "min_significance": 0.0
+    },
+    "top_applications": {
+      "Drug development": 104,
+      "Biomarker discovery": 104,
+      "Therapeutic targets": 80,
+      "Astronaut health monitoring": 79,
+      "Osteoporosis prevention": 79,
+      "Exercise countermeasures": 79,
+      "Space agriculture": 65,
+      "Food production in space": 65,
+      "Life support systems": 64,
+      "Radiation shielding": 38
+    },
+    "analysis_insights": [
+      "Most common research domain: microgravity_research (311 papers)",
+      "Most common methodology: molecular (139 papers)",
+      "High-significance research: 0 papers with significance > 0.5"
+    ]
+  }
+}

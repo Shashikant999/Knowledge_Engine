@@ -1,0 +1,3023 @@
+{
+  "analysis_metadata": {
+    "total_papers_analyzed": 50,
+    "failed_analyses": 0,
+    "analysis_timestamp": 1758825278.4046028,
+    "failed_paper_ids": []
+  },
+  "results": [
+    {
+      "analysis_timestamp": 1758825278.379136,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Stem",
+            "type": "keyword"
+          },
+          {
+            "text": "Cell",
+            "type": "keyword"
+          },
+          {
+            "text": "Health",
+            "type": "keyword"
+          },
+          {
+            "text": "Tissue",
+            "type": "keyword"
+          },
+          {
+            "text": "Regeneration",
+            "type": "keyword"
+          },
+          {
+            "text": "Microgravity",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [
+          "personalized medicine",
+          "biochemistry",
+          "bone physiology",
+          "bioinformatics",
+          "cardiovascular adaptation"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988870/",
+      "publication_id": 2,
+      "title": "Stem Cell Health and Tissue Regeneration in Microgravity"
+    },
+    {
+      "analysis_timestamp": 1758825278.379492,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Mice",
+            "type": "keyword"
+          },
+          {
+            "text": "Bion-M",
+            "type": "keyword"
+          },
+          {
+            "text": "space",
+            "type": "keyword"
+          },
+          {
+            "text": "mission:",
+            "type": "keyword"
+          },
+          {
+            "text": "training",
+            "type": "keyword"
+          },
+          {
+            "text": "selection",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4136787/",
+      "publication_id": 0,
+      "title": "Mice in Bion-M 1 space mission: training and selection"
+    },
+    {
+      "analysis_timestamp": 1758825278.379852,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Microgravity",
+            "type": "keyword"
+          },
+          {
+            "text": "Reduces",
+            "type": "keyword"
+          },
+          {
+            "text": "Differentiation",
+            "type": "keyword"
+          },
+          {
+            "text": "Regenerative",
+            "type": "keyword"
+          },
+          {
+            "text": "Potential",
+            "type": "keyword"
+          },
+          {
+            "text": "Embryonic",
+            "type": "keyword"
+          },
+          {
+            "text": "Stem",
+            "type": "keyword"
+          },
+          {
+            "text": "Cells",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [
+          "personalized medicine",
+          "biochemistry",
+          "bone physiology",
+          "bioinformatics",
+          "cardiovascular adaptation"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7998608/",
+      "publication_id": 3,
+      "title": "Microgravity Reduces the Differentiation and Regenerative Potential of Embryonic Stem Cells"
+    },
+    {
+      "analysis_timestamp": 1758825278.380491,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Microgravity",
+            "type": "keyword"
+          },
+          {
+            "text": "validation",
+            "type": "keyword"
+          },
+          {
+            "text": "novel",
+            "type": "keyword"
+          },
+          {
+            "text": "system",
+            "type": "keyword"
+          },
+          {
+            "text": "isolation",
+            "type": "keyword"
+          },
+          {
+            "text": "multiplex",
+            "type": "keyword"
+          },
+          {
+            "text": "quantitative",
+            "type": "keyword"
+          },
+          {
+            "text": "real",
+            "type": "keyword"
+          },
+          {
+            "text": "time",
+            "type": "keyword"
+          },
+          {
+            "text": "analysis",
+            "type": "keyword"
+          },
+          {
+            "text": "gene",
+            "type": "keyword"
+          },
+          {
+            "text": "expression",
+            "type": "keyword"
+          },
+          {
+            "text": "International",
+            "type": "keyword"
+          },
+          {
+            "text": "Space",
+            "type": "keyword"
+          },
+          {
+            "text": "Station",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "experimental",
+          "molecular"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [
+          "personalized medicine",
+          "bone physiology",
+          "bioinformatics",
+          "cardiovascular adaptation",
+          "genomics"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.35
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5587110/",
+      "publication_id": 4,
+      "title": "Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR analysis of gene expression on the International Space Station"
+    },
+    {
+      "analysis_timestamp": 1758825278.3807518,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Spaceflight",
+            "type": "keyword"
+          },
+          {
+            "text": "Modulates",
+            "type": "keyword"
+          },
+          {
+            "text": "Expression",
+            "type": "keyword"
+          },
+          {
+            "text": "Oxidative",
+            "type": "keyword"
+          },
+          {
+            "text": "Stress",
+            "type": "keyword"
+          },
+          {
+            "text": "Cell",
+            "type": "keyword"
+          },
+          {
+            "text": "Cycle",
+            "type": "keyword"
+          },
+          {
+            "text": "Related",
+            "type": "keyword"
+          },
+          {
+            "text": "Genes",
+            "type": "keyword"
+          },
+          {
+            "text": "Heart",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [
+          "personalized medicine",
+          "biochemistry",
+          "bioinformatics",
+          "genomics",
+          "biotechnology"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396460/",
+      "publication_id": 5,
+      "title": "Spaceflight Modulates the Expression of Key Oxidative Stress and Cell Cycle Related Genes in Heart"
+    },
+    {
+      "analysis_timestamp": 1758825278.381085,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Dose-",
+            "type": "keyword"
+          },
+          {
+            "text": "Ion-Dependent",
+            "type": "keyword"
+          },
+          {
+            "text": "Effects",
+            "type": "keyword"
+          },
+          {
+            "text": "Oxidative",
+            "type": "keyword"
+          },
+          {
+            "text": "Stress",
+            "type": "keyword"
+          },
+          {
+            "text": "Response",
+            "type": "keyword"
+          },
+          {
+            "text": "Space-Like",
+            "type": "keyword"
+          },
+          {
+            "text": "Radiation",
+            "type": "keyword"
+          },
+          {
+            "text": "Exposure",
+            "type": "keyword"
+          },
+          {
+            "text": "Skeletal",
+            "type": "keyword"
+          },
+          {
+            "text": "System",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "physiological"
+        ],
+        "potential_applications": [
+          "Astronaut health monitoring",
+          "Osteoporosis prevention",
+          "Exercise countermeasures",
+          "Radiation shielding",
+          "Cancer risk assessment"
+        ],
+        "related_research_areas": [
+          "cancer biology",
+          "DNA damage",
+          "immune system"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5666799/",
+      "publication_id": 6,
+      "title": "Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like Radiation Exposure in the Skeletal System"
+    },
+    {
+      "analysis_timestamp": 1758825278.3801699,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Microgravity",
+            "type": "keyword"
+          },
+          {
+            "text": "induces",
+            "type": "keyword"
+          },
+          {
+            "text": "pelvic",
+            "type": "keyword"
+          },
+          {
+            "text": "bone",
+            "type": "keyword"
+          },
+          {
+            "text": "loss",
+            "type": "keyword"
+          },
+          {
+            "text": "through",
+            "type": "keyword"
+          },
+          {
+            "text": "osteoclastic",
+            "type": "keyword"
+          },
+          {
+            "text": "activity,",
+            "type": "keyword"
+          },
+          {
+            "text": "osteocytic",
+            "type": "keyword"
+          },
+          {
+            "text": "osteolysis,",
+            "type": "keyword"
+          },
+          {
+            "text": "osteoblastic",
+            "type": "keyword"
+          },
+          {
+            "text": "cell",
+            "type": "keyword"
+          },
+          {
+            "text": "cycle",
+            "type": "keyword"
+          },
+          {
+            "text": "inhibition",
+            "type": "keyword"
+          },
+          {
+            "text": "CDKN1a/p21",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Astronaut health monitoring",
+          "Osteoporosis prevention",
+          "Exercise countermeasures",
+          "Drug development",
+          "Biomarker discovery"
+        ],
+        "related_research_areas": [
+          "biochemistry",
+          "bone physiology",
+          "cardiovascular adaptation",
+          "biotechnology",
+          "muscle physiology"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3630201/",
+      "publication_id": 1,
+      "title": "Microgravity induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21"
+    },
+    {
+      "analysis_timestamp": 1758825278.3829389,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "From",
+            "type": "keyword"
+          },
+          {
+            "text": "bench",
+            "type": "keyword"
+          },
+          {
+            "text": "exploration",
+            "type": "keyword"
+          },
+          {
+            "text": "medicine:",
+            "type": "keyword"
+          },
+          {
+            "text": "NASA",
+            "type": "keyword"
+          },
+          {
+            "text": "life",
+            "type": "keyword"
+          },
+          {
+            "text": "sciences",
+            "type": "keyword"
+          },
+          {
+            "text": "translational",
+            "type": "keyword"
+          },
+          {
+            "text": "research",
+            "type": "keyword"
+          },
+          {
+            "text": "human",
+            "type": "keyword"
+          },
+          {
+            "text": "exploration",
+            "type": "keyword"
+          },
+          {
+            "text": "habitation",
+            "type": "keyword"
+          },
+          {
+            "text": "missions.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460236/",
+      "publication_id": 7,
+      "title": "From the bench to exploration medicine: NASA life sciences translational research for human exploration and habitation missions."
+    },
+    {
+      "analysis_timestamp": 1758825278.383303,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Effects",
+            "type": "keyword"
+          },
+          {
+            "text": "vivo",
+            "type": "keyword"
+          },
+          {
+            "text": "ionizing",
+            "type": "keyword"
+          },
+          {
+            "text": "radiation",
+            "type": "keyword"
+          },
+          {
+            "text": "collagen",
+            "type": "keyword"
+          },
+          {
+            "text": "structure",
+            "type": "keyword"
+          },
+          {
+            "text": "whole-bone",
+            "type": "keyword"
+          },
+          {
+            "text": "mechanical",
+            "type": "keyword"
+          },
+          {
+            "text": "properties",
+            "type": "keyword"
+          },
+          {
+            "text": "mouse",
+            "type": "keyword"
+          },
+          {
+            "text": "vertebrae.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Astronaut health monitoring",
+          "Osteoporosis prevention",
+          "Exercise countermeasures",
+          "Radiation shielding",
+          "Cancer risk assessment"
+        ],
+        "related_research_areas": [
+          "cancer biology",
+          "DNA damage",
+          "immune system"
+        ],
+        "research_domain": "bone_muscle",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6813909/",
+      "publication_id": 9,
+      "title": "Effects of ex vivo ionizing radiation on collagen structure and whole-bone mechanical properties of mouse vertebrae."
+    },
+    {
+      "analysis_timestamp": 1758825278.3836339,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "AtRabD2b",
+            "type": "keyword"
+          },
+          {
+            "text": "AtRabD2c",
+            "type": "keyword"
+          },
+          {
+            "text": "have",
+            "type": "keyword"
+          },
+          {
+            "text": "overlapping",
+            "type": "keyword"
+          },
+          {
+            "text": "functions",
+            "type": "keyword"
+          },
+          {
+            "text": "pollen",
+            "type": "keyword"
+          },
+          {
+            "text": "development",
+            "type": "keyword"
+          },
+          {
+            "text": "pollen",
+            "type": "keyword"
+          },
+          {
+            "text": "tube",
+            "type": "keyword"
+          },
+          {
+            "text": "growth.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "physiological"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3040128/",
+      "publication_id": 11,
+      "title": "AtRabD2b and AtRabD2c have overlapping functions in pollen development and pollen tube growth."
+    },
+    {
+      "analysis_timestamp": 1758825278.383959,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "High-precision",
+            "type": "keyword"
+          },
+          {
+            "text": "method",
+            "type": "keyword"
+          },
+          {
+            "text": "cyclic",
+            "type": "keyword"
+          },
+          {
+            "text": "loading",
+            "type": "keyword"
+          },
+          {
+            "text": "small-animal",
+            "type": "keyword"
+          },
+          {
+            "text": "vertebrae",
+            "type": "keyword"
+          },
+          {
+            "text": "assess",
+            "type": "keyword"
+          },
+          {
+            "text": "bone",
+            "type": "keyword"
+          },
+          {
+            "text": "quality.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Astronaut health monitoring",
+          "Osteoporosis prevention",
+          "Exercise countermeasures"
+        ],
+        "related_research_areas": [],
+        "research_domain": "bone_muscle",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6222041/",
+      "publication_id": 8,
+      "title": "High-precision method for cyclic loading of small-animal vertebrae to assess bone quality."
+    },
+    {
+      "analysis_timestamp": 1758825278.3846688,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Absence",
+            "type": "keyword"
+          },
+          {
+            "text": "gamma-sarcoglycan",
+            "type": "keyword"
+          },
+          {
+            "text": "alters",
+            "type": "keyword"
+          },
+          {
+            "text": "response",
+            "type": "keyword"
+          },
+          {
+            "text": "p70S6",
+            "type": "keyword"
+          },
+          {
+            "text": "kinase",
+            "type": "keyword"
+          },
+          {
+            "text": "mechanical",
+            "type": "keyword"
+          },
+          {
+            "text": "perturbation",
+            "type": "keyword"
+          },
+          {
+            "text": "murine",
+            "type": "keyword"
+          },
+          {
+            "text": "skeletal",
+            "type": "keyword"
+          },
+          {
+            "text": "muscle",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "physiological"
+        ],
+        "potential_applications": [
+          "Astronaut health monitoring",
+          "Osteoporosis prevention",
+          "Exercise countermeasures"
+        ],
+        "related_research_areas": [],
+        "research_domain": "bone_muscle",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4095884/",
+      "publication_id": 10,
+      "title": "Absence of gamma-sarcoglycan alters the response of p70S6 kinase to mechanical perturbation in murine skeletal muscle"
+    },
+    {
+      "analysis_timestamp": 1758825278.38558,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "TNO1",
+            "type": "keyword"
+          },
+          {
+            "text": "involved",
+            "type": "keyword"
+          },
+          {
+            "text": "salt",
+            "type": "keyword"
+          },
+          {
+            "text": "tolerance",
+            "type": "keyword"
+          },
+          {
+            "text": "vacuolar",
+            "type": "keyword"
+          },
+          {
+            "text": "trafficking",
+            "type": "keyword"
+          },
+          {
+            "text": "Arabidopsis.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3177255/",
+      "publication_id": 12,
+      "title": "TNO1 is involved in salt tolerance and vacuolar trafficking in Arabidopsis."
+    },
+    {
+      "analysis_timestamp": 1758825278.385889,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Functional",
+            "type": "keyword"
+          },
+          {
+            "text": "redundancy",
+            "type": "keyword"
+          },
+          {
+            "text": "between",
+            "type": "keyword"
+          },
+          {
+            "text": "trans-Golgi",
+            "type": "keyword"
+          },
+          {
+            "text": "network",
+            "type": "keyword"
+          },
+          {
+            "text": "SNARE",
+            "type": "keyword"
+          },
+          {
+            "text": "family",
+            "type": "keyword"
+          },
+          {
+            "text": "members",
+            "type": "keyword"
+          },
+          {
+            "text": "Arabidopsis",
+            "type": "keyword"
+          },
+          {
+            "text": "thaliana.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "physiological"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11500582/",
+      "publication_id": 13,
+      "title": "Functional redundancy between trans-Golgi network SNARE family members in Arabidopsis thaliana."
+    },
+    {
+      "analysis_timestamp": 1758825278.3862011,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Root",
+            "type": "keyword"
+          },
+          {
+            "text": "growth",
+            "type": "keyword"
+          },
+          {
+            "text": "movements:",
+            "type": "keyword"
+          },
+          {
+            "text": "Waving",
+            "type": "keyword"
+          },
+          {
+            "text": "skewing.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5387210/",
+      "publication_id": 14,
+      "title": "Root growth movements: Waving and skewing."
+    },
+    {
+      "analysis_timestamp": 1758825278.386742,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "TNO1,",
+            "type": "keyword"
+          },
+          {
+            "text": "TGN-localized",
+            "type": "keyword"
+          },
+          {
+            "text": "SNARE-interacting",
+            "type": "keyword"
+          },
+          {
+            "text": "protein,",
+            "type": "keyword"
+          },
+          {
+            "text": "modulates",
+            "type": "keyword"
+          },
+          {
+            "text": "root",
+            "type": "keyword"
+          },
+          {
+            "text": "skewing",
+            "type": "keyword"
+          },
+          {
+            "text": "Arabidopsis",
+            "type": "keyword"
+          },
+          {
+            "text": "thaliana.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5387210/",
+      "publication_id": 16,
+      "title": "TNO1, a TGN-localized SNARE-interacting protein, modulates root skewing in Arabidopsis thaliana."
+    },
+    {
+      "analysis_timestamp": 1758825278.386456,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Gravitropism",
+            "type": "keyword"
+          },
+          {
+            "text": "lateral",
+            "type": "keyword"
+          },
+          {
+            "text": "root",
+            "type": "keyword"
+          },
+          {
+            "text": "emergence",
+            "type": "keyword"
+          },
+          {
+            "text": "dependent",
+            "type": "keyword"
+          },
+          {
+            "text": "trans-Golgi",
+            "type": "keyword"
+          },
+          {
+            "text": "network",
+            "type": "keyword"
+          },
+          {
+            "text": "protein",
+            "type": "keyword"
+          },
+          {
+            "text": "TNO1",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4642138/",
+      "publication_id": 15,
+      "title": "Gravitropism and lateral root emergence are dependent on the trans-Golgi network protein TNO1"
+    },
+    {
+      "analysis_timestamp": 1758825278.387358,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Drosophila",
+            "type": "keyword"
+          },
+          {
+            "text": "protein",
+            "type": "keyword"
+          },
+          {
+            "text": "Spag4",
+            "type": "keyword"
+          },
+          {
+            "text": "cooperates",
+            "type": "keyword"
+          },
+          {
+            "text": "with",
+            "type": "keyword"
+          },
+          {
+            "text": "coiled-coil",
+            "type": "keyword"
+          },
+          {
+            "text": "protein",
+            "type": "keyword"
+          },
+          {
+            "text": "Yuri",
+            "type": "keyword"
+          },
+          {
+            "text": "Gagarin",
+            "type": "keyword"
+          },
+          {
+            "text": "maintain",
+            "type": "keyword"
+          },
+          {
+            "text": "association",
+            "type": "keyword"
+          },
+          {
+            "text": "basal",
+            "type": "keyword"
+          },
+          {
+            "text": "body",
+            "type": "keyword"
+          },
+          {
+            "text": "spermatid",
+            "type": "keyword"
+          },
+          {
+            "text": "nucleus.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [],
+        "research_domain": "cell_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2915878/",
+      "publication_id": 17,
+      "title": "The Drosophila SUN protein Spag4 cooperates with the coiled-coil protein Yuri Gagarin to maintain association of the basal body and spermatid nucleus."
+    },
+    {
+      "analysis_timestamp": 1758825278.3876638,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Toll",
+            "type": "keyword"
+          },
+          {
+            "text": "mediated",
+            "type": "keyword"
+          },
+          {
+            "text": "infection",
+            "type": "keyword"
+          },
+          {
+            "text": "response",
+            "type": "keyword"
+          },
+          {
+            "text": "altered",
+            "type": "keyword"
+          },
+          {
+            "text": "gravity",
+            "type": "keyword"
+          },
+          {
+            "text": "spaceflight",
+            "type": "keyword"
+          },
+          {
+            "text": "Drosophila",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "physiological"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901686/",
+      "publication_id": 18,
+      "title": "Toll mediated infection response is altered by gravity and spaceflight in Drosophila"
+    },
+    {
+      "analysis_timestamp": 1758825278.389033,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Multi-omics",
+            "type": "keyword"
+          },
+          {
+            "text": "analysis",
+            "type": "keyword"
+          },
+          {
+            "text": "multiple",
+            "type": "keyword"
+          },
+          {
+            "text": "missions",
+            "type": "keyword"
+          },
+          {
+            "text": "space",
+            "type": "keyword"
+          },
+          {
+            "text": "reveal",
+            "type": "keyword"
+          },
+          {
+            "text": "theme",
+            "type": "keyword"
+          },
+          {
+            "text": "lipid",
+            "type": "keyword"
+          },
+          {
+            "text": "dysregulation",
+            "type": "keyword"
+          },
+          {
+            "text": "mouse",
+            "type": "keyword"
+          },
+          {
+            "text": "liver",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "experimental"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.25
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6985101/",
+      "publication_id": 19,
+      "title": "Multi-omics analysis of multiple missions to space reveal a theme of lipid dysregulation in mouse liver"
+    },
+    {
+      "analysis_timestamp": 1758825278.3893518,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "NASA",
+            "type": "keyword"
+          },
+          {
+            "text": "GeneLab",
+            "type": "keyword"
+          },
+          {
+            "text": "platform",
+            "type": "keyword"
+          },
+          {
+            "text": "utilized",
+            "type": "keyword"
+          },
+          {
+            "text": "biological",
+            "type": "keyword"
+          },
+          {
+            "text": "response",
+            "type": "keyword"
+          },
+          {
+            "text": "space",
+            "type": "keyword"
+          },
+          {
+            "text": "radiation",
+            "type": "keyword"
+          },
+          {
+            "text": "animal",
+            "type": "keyword"
+          },
+          {
+            "text": "models",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "computational",
+          "molecular",
+          "physiological"
+        ],
+        "potential_applications": [
+          "Radiation shielding",
+          "Cancer risk assessment",
+          "Protective pharmaceuticals"
+        ],
+        "related_research_areas": [
+          "personalized medicine",
+          "bioinformatics",
+          "DNA damage",
+          "immune system",
+          "genomics"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7072278/",
+      "publication_id": 22,
+      "title": "NASA GeneLab platform utilized for biological response to space radiation in animal models"
+    },
+    {
+      "analysis_timestamp": 1758825278.3898208,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "GeneLab",
+            "type": "keyword"
+          },
+          {
+            "text": "database",
+            "type": "keyword"
+          },
+          {
+            "text": "analyses",
+            "type": "keyword"
+          },
+          {
+            "text": "suggest",
+            "type": "keyword"
+          },
+          {
+            "text": "long-term",
+            "type": "keyword"
+          },
+          {
+            "text": "impact",
+            "type": "keyword"
+          },
+          {
+            "text": "space",
+            "type": "keyword"
+          },
+          {
+            "text": "radiation",
+            "type": "keyword"
+          },
+          {
+            "text": "cardiovascular",
+            "type": "keyword"
+          },
+          {
+            "text": "system",
+            "type": "keyword"
+          },
+          {
+            "text": "activation",
+            "type": "keyword"
+          },
+          {
+            "text": "through",
+            "type": "keyword"
+          },
+          {
+            "text": "reactive",
+            "type": "keyword"
+          },
+          {
+            "text": "oxygen",
+            "type": "keyword"
+          },
+          {
+            "text": "species.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Radiation shielding",
+          "Cancer risk assessment",
+          "Protective pharmaceuticals"
+        ],
+        "related_research_areas": [
+          "personalized medicine",
+          "bioinformatics",
+          "DNA damage",
+          "immune system",
+          "genomics"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6387434/",
+      "publication_id": 20,
+      "title": "GeneLab database analyses suggest long-term impact of space radiation on the cardiovascular system by the activation of FYN through reactive oxygen species."
+    },
+    {
+      "analysis_timestamp": 1758825278.3903182,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Circulating",
+            "type": "keyword"
+          },
+          {
+            "text": "miRNA",
+            "type": "keyword"
+          },
+          {
+            "text": "spaceflight",
+            "type": "keyword"
+          },
+          {
+            "text": "signature",
+            "type": "keyword"
+          },
+          {
+            "text": "reveals",
+            "type": "keyword"
+          },
+          {
+            "text": "targets",
+            "type": "keyword"
+          },
+          {
+            "text": "countermeasure",
+            "type": "keyword"
+          },
+          {
+            "text": "development",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8441986/",
+      "publication_id": 23,
+      "title": "Circulating miRNA spaceflight signature reveals targets for countermeasure development"
+    },
+    {
+      "analysis_timestamp": 1758825278.3905878,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "FAIRness",
+            "type": "keyword"
+          },
+          {
+            "text": "usability",
+            "type": "keyword"
+          },
+          {
+            "text": "open-access",
+            "type": "keyword"
+          },
+          {
+            "text": "omics",
+            "type": "keyword"
+          },
+          {
+            "text": "data",
+            "type": "keyword"
+          },
+          {
+            "text": "systems.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6371294/",
+      "publication_id": 21,
+      "title": "FAIRness and usability for open-access omics data systems."
+    },
+    {
+      "analysis_timestamp": 1758825278.3912718,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Machine",
+            "type": "keyword"
+          },
+          {
+            "text": "learning",
+            "type": "keyword"
+          },
+          {
+            "text": "algorithm",
+            "type": "keyword"
+          },
+          {
+            "text": "characterize",
+            "type": "keyword"
+          },
+          {
+            "text": "antimicrobial",
+            "type": "keyword"
+          },
+          {
+            "text": "resistance",
+            "type": "keyword"
+          },
+          {
+            "text": "associated",
+            "type": "keyword"
+          },
+          {
+            "text": "with",
+            "type": "keyword"
+          },
+          {
+            "text": "International",
+            "type": "keyword"
+          },
+          {
+            "text": "Space",
+            "type": "keyword"
+          },
+          {
+            "text": "Station",
+            "type": "keyword"
+          },
+          {
+            "text": "surface",
+            "type": "keyword"
+          },
+          {
+            "text": "microbiome",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400218/",
+      "publication_id": 24,
+      "title": "Machine learning algorithm to characterize antimicrobial resistance associated with the International Space Station surface microbiome"
+    },
+    {
+      "analysis_timestamp": 1758825278.3914628,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Extraterrestrial",
+            "type": "keyword"
+          },
+          {
+            "text": "Gynecology:",
+            "type": "keyword"
+          },
+          {
+            "text": "Could",
+            "type": "keyword"
+          },
+          {
+            "text": "Spaceflight",
+            "type": "keyword"
+          },
+          {
+            "text": "Increase",
+            "type": "keyword"
+          },
+          {
+            "text": "Risk",
+            "type": "keyword"
+          },
+          {
+            "text": "Developing",
+            "type": "keyword"
+          },
+          {
+            "text": "Cancer",
+            "type": "keyword"
+          },
+          {
+            "text": "Female",
+            "type": "keyword"
+          },
+          {
+            "text": "Astronauts?",
+            "type": "keyword"
+          },
+          {
+            "text": "Updated",
+            "type": "keyword"
+          },
+          {
+            "text": "Review",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.3
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9267413/",
+      "publication_id": 25,
+      "title": "Extraterrestrial Gynecology: Could Spaceflight Increase the Risk of Developing Cancer in Female Astronauts? An Updated Review"
+    },
+    {
+      "analysis_timestamp": 1758825278.3925881,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Muscle",
+            "type": "keyword"
+          },
+          {
+            "text": "atrophy",
+            "type": "keyword"
+          },
+          {
+            "text": "phenotype",
+            "type": "keyword"
+          },
+          {
+            "text": "gene",
+            "type": "keyword"
+          },
+          {
+            "text": "expression",
+            "type": "keyword"
+          },
+          {
+            "text": "during",
+            "type": "keyword"
+          },
+          {
+            "text": "spaceflight",
+            "type": "keyword"
+          },
+          {
+            "text": "linked",
+            "type": "keyword"
+          },
+          {
+            "text": "metabolic",
+            "type": "keyword"
+          },
+          {
+            "text": "crosstalk",
+            "type": "keyword"
+          },
+          {
+            "text": "both",
+            "type": "keyword"
+          },
+          {
+            "text": "liver",
+            "type": "keyword"
+          },
+          {
+            "text": "muscle",
+            "type": "keyword"
+          },
+          {
+            "text": "mice.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Astronaut health monitoring",
+          "Osteoporosis prevention",
+          "Exercise countermeasures"
+        ],
+        "related_research_areas": [
+          "personalized medicine",
+          "genomics",
+          "bioinformatics"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576569/",
+      "publication_id": 26,
+      "title": "Muscle atrophy phenotype gene expression during spaceflight is linked to a metabolic crosstalk in both the liver and the muscle in mice."
+    },
+    {
+      "analysis_timestamp": 1758825278.392768,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "comprehensive",
+            "type": "keyword"
+          },
+          {
+            "text": "SARS-CoV-2",
+            "type": "keyword"
+          },
+          {
+            "text": "COVID-19",
+            "type": "keyword"
+          },
+          {
+            "text": "review,",
+            "type": "keyword"
+          },
+          {
+            "text": "Part",
+            "type": "keyword"
+          },
+          {
+            "text": "Host",
+            "type": "keyword"
+          },
+          {
+            "text": "extracellular",
+            "type": "keyword"
+          },
+          {
+            "text": "systemic",
+            "type": "keyword"
+          },
+          {
+            "text": "effects",
+            "type": "keyword"
+          },
+          {
+            "text": "SARS-CoV-2",
+            "type": "keyword"
+          },
+          {
+            "text": "infection",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [
+          "biochemistry",
+          "biotechnology",
+          "molecular biology"
+        ],
+        "research_domain": "cell_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10772081/",
+      "publication_id": 28,
+      "title": "A comprehensive SARS-CoV-2 and COVID-19 review, Part 2: Host extracellular to systemic effects of SARS-CoV-2 infection"
+    },
+    {
+      "analysis_timestamp": 1758825278.393217,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Aging",
+            "type": "keyword"
+          },
+          {
+            "text": "putative",
+            "type": "keyword"
+          },
+          {
+            "text": "frailty",
+            "type": "keyword"
+          },
+          {
+            "text": "biomarkers",
+            "type": "keyword"
+          },
+          {
+            "text": "altered",
+            "type": "keyword"
+          },
+          {
+            "text": "spaceflight",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166946/",
+      "publication_id": 29,
+      "title": "Aging and putative frailty biomarkers are altered by spaceflight"
+    },
+    {
+      "analysis_timestamp": 1758825278.3929422,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Chromosomal",
+            "type": "keyword"
+          },
+          {
+            "text": "positioning",
+            "type": "keyword"
+          },
+          {
+            "text": "epigenetic",
+            "type": "keyword"
+          },
+          {
+            "text": "architecture",
+            "type": "keyword"
+          },
+          {
+            "text": "influence",
+            "type": "keyword"
+          },
+          {
+            "text": "methylation",
+            "type": "keyword"
+          },
+          {
+            "text": "patterns",
+            "type": "keyword"
+          },
+          {
+            "text": "triggered",
+            "type": "keyword"
+          },
+          {
+            "text": "galactic",
+            "type": "keyword"
+          },
+          {
+            "text": "cosmic",
+            "type": "keyword"
+          },
+          {
+            "text": "radiation",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Radiation shielding",
+          "Cancer risk assessment",
+          "Protective pharmaceuticals"
+        ],
+        "related_research_areas": [
+          "personalized medicine",
+          "bioinformatics",
+          "DNA damage",
+          "immune system",
+          "genomics"
+        ],
+        "research_domain": "cell_biology",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10789781/",
+      "publication_id": 27,
+      "title": "Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation"
+    },
+    {
+      "analysis_timestamp": 1758825278.39363,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Space",
+            "type": "keyword"
+          },
+          {
+            "text": "radiation",
+            "type": "keyword"
+          },
+          {
+            "text": "damage",
+            "type": "keyword"
+          },
+          {
+            "text": "rescued",
+            "type": "keyword"
+          },
+          {
+            "text": "inhibition",
+            "type": "keyword"
+          },
+          {
+            "text": "spaceflight",
+            "type": "keyword"
+          },
+          {
+            "text": "associated",
+            "type": "keyword"
+          },
+          {
+            "text": "miRNAs",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Radiation shielding",
+          "Cancer risk assessment",
+          "Protective pharmaceuticals"
+        ],
+        "related_research_areas": [
+          "cancer biology",
+          "DNA damage",
+          "immune system"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.3
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166944/",
+      "publication_id": 30,
+      "title": "Space radiation damage rescued by inhibition of key spaceflight associated miRNAs"
+    },
+    {
+      "analysis_timestamp": 1758825278.395055,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Innate",
+            "type": "keyword"
+          },
+          {
+            "text": "immune",
+            "type": "keyword"
+          },
+          {
+            "text": "responses",
+            "type": "keyword"
+          },
+          {
+            "text": "Drosophila",
+            "type": "keyword"
+          },
+          {
+            "text": "melanogaster",
+            "type": "keyword"
+          },
+          {
+            "text": "altered",
+            "type": "keyword"
+          },
+          {
+            "text": "spaceflight.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "physiological"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7000411/",
+      "publication_id": 32,
+      "title": "Innate immune responses of Drosophila melanogaster are altered by spaceflight."
+    },
+    {
+      "analysis_timestamp": 1758825278.395277,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Ethical",
+            "type": "keyword"
+          },
+          {
+            "text": "considerations",
+            "type": "keyword"
+          },
+          {
+            "text": "non-governmental",
+            "type": "keyword"
+          },
+          {
+            "text": "space",
+            "type": "keyword"
+          },
+          {
+            "text": "exploration",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166968/",
+      "publication_id": 31,
+      "title": "Ethical considerations for the age of non-governmental space exploration"
+    },
+    {
+      "analysis_timestamp": 1758825278.395628,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Regulation",
+            "type": "keyword"
+          },
+          {
+            "text": "plant",
+            "type": "keyword"
+          },
+          {
+            "text": "gravity",
+            "type": "keyword"
+          },
+          {
+            "text": "sensing",
+            "type": "keyword"
+          },
+          {
+            "text": "signaling",
+            "type": "keyword"
+          },
+          {
+            "text": "actin",
+            "type": "keyword"
+          },
+          {
+            "text": "cytoskeleton.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Space agriculture",
+          "Food production in space",
+          "Life support systems"
+        ],
+        "related_research_areas": [
+          "life support",
+          "agriculture",
+          "nutrition"
+        ],
+        "research_domain": "plant_biology",
+        "research_significance": 0.2
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716943/",
+      "publication_id": 34,
+      "title": "Regulation of plant gravity sensing and signaling by the actin cytoskeleton."
+    },
+    {
+      "analysis_timestamp": 1758825278.3959098,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Prolonged",
+            "type": "keyword"
+          },
+          {
+            "text": "Exposure",
+            "type": "keyword"
+          },
+          {
+            "text": "Microgravity",
+            "type": "keyword"
+          },
+          {
+            "text": "Reduces",
+            "type": "keyword"
+          },
+          {
+            "text": "Cardiac",
+            "type": "keyword"
+          },
+          {
+            "text": "Contractility",
+            "type": "keyword"
+          },
+          {
+            "text": "Initiates",
+            "type": "keyword"
+          },
+          {
+            "text": "Remodeling",
+            "type": "keyword"
+          },
+          {
+            "text": "Drosophila",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "computational"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [
+          "muscle physiology",
+          "cardiovascular adaptation",
+          "bone physiology"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787258/",
+      "publication_id": 33,
+      "title": "Prolonged Exposure to Microgravity Reduces Cardiac Contractility and Initiates Remodeling in Drosophila"
+    },
+    {
+      "analysis_timestamp": 1758825278.396182,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "HLB1",
+            "type": "keyword"
+          },
+          {
+            "text": "Tetratricopeptide",
+            "type": "keyword"
+          },
+          {
+            "text": "Repeat",
+            "type": "keyword"
+          },
+          {
+            "text": "Domain-Containing",
+            "type": "keyword"
+          },
+          {
+            "text": "Protein",
+            "type": "keyword"
+          },
+          {
+            "text": "That",
+            "type": "keyword"
+          },
+          {
+            "text": "Operates",
+            "type": "keyword"
+          },
+          {
+            "text": "Intersection",
+            "type": "keyword"
+          },
+          {
+            "text": "Exocytic",
+            "type": "keyword"
+          },
+          {
+            "text": "Endocytic",
+            "type": "keyword"
+          },
+          {
+            "text": "Pathways",
+            "type": "keyword"
+          },
+          {
+            "text": "TGN/EE",
+            "type": "keyword"
+          },
+          {
+            "text": "Arabidopsis",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.1
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826010/",
+      "publication_id": 35,
+      "title": "HLB1 Is a Tetratricopeptide Repeat Domain-Containing Protein That Operates at the Intersection of the Exocytic and Endocytic Pathways at the TGN/EE in Arabidopsis"
+    },
+    {
+      "analysis_timestamp": 1758825278.397402,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "ERULUS",
+            "type": "keyword"
+          },
+          {
+            "text": "plasma",
+            "type": "keyword"
+          },
+          {
+            "text": "membrane-localized",
+            "type": "keyword"
+          },
+          {
+            "text": "receptor-like",
+            "type": "keyword"
+          },
+          {
+            "text": "kinase",
+            "type": "keyword"
+          },
+          {
+            "text": "that",
+            "type": "keyword"
+          },
+          {
+            "text": "specifies",
+            "type": "keyword"
+          },
+          {
+            "text": "root",
+            "type": "keyword"
+          },
+          {
+            "text": "hair",
+            "type": "keyword"
+          },
+          {
+            "text": "growth",
+            "type": "keyword"
+          },
+          {
+            "text": "maintaining",
+            "type": "keyword"
+          },
+          {
+            "text": "tip-focused",
+            "type": "keyword"
+          },
+          {
+            "text": "cytoplasmic",
+            "type": "keyword"
+          },
+          {
+            "text": "calcium",
+            "type": "keyword"
+          },
+          {
+            "text": "oscillations.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6048781/",
+      "publication_id": 36,
+      "title": "ERULUS is a plasma membrane-localized receptor-like kinase that specifies root hair growth by maintaining tip-focused cytoplasmic calcium oscillations."
+    },
+    {
+      "analysis_timestamp": 1758825278.398806,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Brassinosteroids",
+            "type": "keyword"
+          },
+          {
+            "text": "inhibit",
+            "type": "keyword"
+          },
+          {
+            "text": "autotropic",
+            "type": "keyword"
+          },
+          {
+            "text": "root",
+            "type": "keyword"
+          },
+          {
+            "text": "straightening",
+            "type": "keyword"
+          },
+          {
+            "text": "modifying",
+            "type": "keyword"
+          },
+          {
+            "text": "filamentous-actin",
+            "type": "keyword"
+          },
+          {
+            "text": "organization",
+            "type": "keyword"
+          },
+          {
+            "text": "dynamics.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7010715/",
+      "publication_id": 37,
+      "title": "Brassinosteroids inhibit autotropic root straightening by modifying filamentous-actin organization and dynamics."
+    },
+    {
+      "analysis_timestamp": 1758825278.39928,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Microgravity",
+            "type": "keyword"
+          },
+          {
+            "text": "Stress:",
+            "type": "keyword"
+          },
+          {
+            "text": "Bone",
+            "type": "keyword"
+          },
+          {
+            "text": "Connective",
+            "type": "keyword"
+          },
+          {
+            "text": "Tissue",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Astronaut health monitoring",
+          "Osteoporosis prevention",
+          "Exercise countermeasures"
+        ],
+        "related_research_areas": [
+          "muscle physiology",
+          "cardiovascular adaptation",
+          "bone physiology"
+        ],
+        "research_domain": "microgravity_research",
+        "research_significance": 0.15
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11579474/",
+      "publication_id": 40,
+      "title": "Microgravity Stress: Bone and Connective Tissue"
+    },
+    {
+      "analysis_timestamp": 1758825278.399754,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Cell",
+            "type": "keyword"
+          },
+          {
+            "text": "type-specific",
+            "type": "keyword"
+          },
+          {
+            "text": "imaging",
+            "type": "keyword"
+          },
+          {
+            "text": "calcium",
+            "type": "keyword"
+          },
+          {
+            "text": "signaling",
+            "type": "keyword"
+          },
+          {
+            "text": "Arabidopsis",
+            "type": "keyword"
+          },
+          {
+            "text": "thaliana",
+            "type": "keyword"
+          },
+          {
+            "text": "seedling",
+            "type": "keyword"
+          },
+          {
+            "text": "roots",
+            "type": "keyword"
+          },
+          {
+            "text": "using",
+            "type": "keyword"
+          },
+          {
+            "text": "GCaMP3.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [
+          "Space agriculture",
+          "Food production in space",
+          "Life support systems",
+          "Drug development",
+          "Biomarker discovery"
+        ],
+        "related_research_areas": [
+          "biochemistry",
+          "biotechnology",
+          "molecular biology"
+        ],
+        "research_domain": "plant_biology",
+        "research_significance": 0.1
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7503278/",
+      "publication_id": 38,
+      "title": "Cell type-specific imaging of calcium signaling in Arabidopsis thaliana seedling roots using GCaMP3."
+    },
+    {
+      "analysis_timestamp": 1758825278.4001112,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Spatial",
+            "type": "keyword"
+          },
+          {
+            "text": "temporal",
+            "type": "keyword"
+          },
+          {
+            "text": "localization",
+            "type": "keyword"
+          },
+          {
+            "text": "SPIRRIG",
+            "type": "keyword"
+          },
+          {
+            "text": "WAVE/SCAR",
+            "type": "keyword"
+          },
+          {
+            "text": "reveal",
+            "type": "keyword"
+          },
+          {
+            "text": "roles",
+            "type": "keyword"
+          },
+          {
+            "text": "these",
+            "type": "keyword"
+          },
+          {
+            "text": "proteins",
+            "type": "keyword"
+          },
+          {
+            "text": "actin-mediated",
+            "type": "keyword"
+          },
+          {
+            "text": "root",
+            "type": "keyword"
+          },
+          {
+            "text": "hair",
+            "type": "keyword"
+          },
+          {
+            "text": "development.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [],
+        "research_domain": "plant_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364238/",
+      "publication_id": 39,
+      "title": "Spatial and temporal localization of SPIRRIG and WAVE/SCAR reveal roles for these proteins in actin-mediated root hair development."
+    },
+    {
+      "analysis_timestamp": 1758825278.4004369,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "aureus",
+            "type": "keyword"
+          },
+          {
+            "text": "MscL",
+            "type": "keyword"
+          },
+          {
+            "text": "pentamer",
+            "type": "keyword"
+          },
+          {
+            "text": "vivo",
+            "type": "keyword"
+          },
+          {
+            "text": "variable",
+            "type": "keyword"
+          },
+          {
+            "text": "stoichiometries",
+            "type": "keyword"
+          },
+          {
+            "text": "vitro:",
+            "type": "keyword"
+          },
+          {
+            "text": "implications",
+            "type": "keyword"
+          },
+          {
+            "text": "detergent-solubilized",
+            "type": "keyword"
+          },
+          {
+            "text": "membrane",
+            "type": "keyword"
+          },
+          {
+            "text": "proteins",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [],
+        "research_domain": "cell_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2998437/",
+      "publication_id": 41,
+      "title": "S. aureus MscL is a pentamer in vivo but of variable stoichiometries in vitro: implications for detergent-solubilized membrane proteins"
+    },
+    {
+      "analysis_timestamp": 1758825278.401294,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Manipulating",
+            "type": "keyword"
+          },
+          {
+            "text": "permeation",
+            "type": "keyword"
+          },
+          {
+            "text": "charged",
+            "type": "keyword"
+          },
+          {
+            "text": "compounds",
+            "type": "keyword"
+          },
+          {
+            "text": "through",
+            "type": "keyword"
+          },
+          {
+            "text": "MscL",
+            "type": "keyword"
+          },
+          {
+            "text": "nanovalve.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3005423/",
+      "publication_id": 42,
+      "title": "Manipulating the permeation of charged compounds through the MscL nanovalve."
+    },
+    {
+      "analysis_timestamp": 1758825278.4015439,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Three",
+            "type": "keyword"
+          },
+          {
+            "text": "routes",
+            "type": "keyword"
+          },
+          {
+            "text": "modulate",
+            "type": "keyword"
+          },
+          {
+            "text": "pore",
+            "type": "keyword"
+          },
+          {
+            "text": "size",
+            "type": "keyword"
+          },
+          {
+            "text": "MscL",
+            "type": "keyword"
+          },
+          {
+            "text": "channel/nanovalve",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3289768/",
+      "publication_id": 44,
+      "title": "Three routes to modulate the pore size of the MscL channel/nanovalve"
+    },
+    {
+      "analysis_timestamp": 1758825278.4018838,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "oligomeric",
+            "type": "keyword"
+          },
+          {
+            "text": "state",
+            "type": "keyword"
+          },
+          {
+            "text": "truncated",
+            "type": "keyword"
+          },
+          {
+            "text": "mechanosensitive",
+            "type": "keyword"
+          },
+          {
+            "text": "channel",
+            "type": "keyword"
+          },
+          {
+            "text": "large",
+            "type": "keyword"
+          },
+          {
+            "text": "conductance",
+            "type": "keyword"
+          },
+          {
+            "text": "shows",
+            "type": "keyword"
+          },
+          {
+            "text": "variance",
+            "type": "keyword"
+          },
+          {
+            "text": "vivo.",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3190158/",
+      "publication_id": 43,
+      "title": "The oligomeric state of the truncated mechanosensitive channel of large conductance shows no variance in vivo."
+    },
+    {
+      "analysis_timestamp": 1758825278.4026911,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "dynamics",
+            "type": "keyword"
+          },
+          {
+            "text": "protein-protein",
+            "type": "keyword"
+          },
+          {
+            "text": "interactions",
+            "type": "keyword"
+          },
+          {
+            "text": "between",
+            "type": "keyword"
+          },
+          {
+            "text": "domains",
+            "type": "keyword"
+          },
+          {
+            "text": "MscL",
+            "type": "keyword"
+          },
+          {
+            "text": "cytoplasmic-lipid",
+            "type": "keyword"
+          },
+          {
+            "text": "interface",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [
+          "Drug development",
+          "Biomarker discovery",
+          "Therapeutic targets"
+        ],
+        "related_research_areas": [],
+        "research_domain": "cell_biology",
+        "research_significance": 0.1
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3508904/",
+      "publication_id": 45,
+      "title": "The dynamics of protein-protein interactions between domains of MscL at the cytoplasmic-lipid interface"
+    },
+    {
+      "analysis_timestamp": 1758825278.4032168,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Chimeras",
+            "type": "keyword"
+          },
+          {
+            "text": "reveal",
+            "type": "keyword"
+          },
+          {
+            "text": "single",
+            "type": "keyword"
+          },
+          {
+            "text": "lipid-interface",
+            "type": "keyword"
+          },
+          {
+            "text": "residue",
+            "type": "keyword"
+          },
+          {
+            "text": "that",
+            "type": "keyword"
+          },
+          {
+            "text": "controls",
+            "type": "keyword"
+          },
+          {
+            "text": "MscL",
+            "type": "keyword"
+          },
+          {
+            "text": "channel",
+            "type": "keyword"
+          },
+          {
+            "text": "kinetics",
+            "type": "keyword"
+          },
+          {
+            "text": "well",
+            "type": "keyword"
+          },
+          {
+            "text": "mechanosensitivity",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3593973/",
+      "publication_id": 47,
+      "title": "Chimeras reveal a single lipid-interface residue that controls MscL channel kinetics as well as mechanosensitivity"
+    },
+    {
+      "analysis_timestamp": 1758825278.402946,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "MscS",
+            "type": "keyword"
+          },
+          {
+            "text": "MscL",
+            "type": "keyword"
+          },
+          {
+            "text": "families",
+            "type": "keyword"
+          },
+          {
+            "text": "mechanosensitive",
+            "type": "keyword"
+          },
+          {
+            "text": "channels",
+            "type": "keyword"
+          },
+          {
+            "text": "microbial",
+            "type": "keyword"
+          },
+          {
+            "text": "emergency",
+            "type": "keyword"
+          },
+          {
+            "text": "release",
+            "type": "keyword"
+          },
+          {
+            "text": "valves",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [],
+        "potential_applications": [],
+        "related_research_areas": [],
+        "research_domain": "general_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3430326/",
+      "publication_id": 46,
+      "title": "The MscS and MscL families of mechanosensitive channels act as microbial emergency release valves"
+    },
+    {
+      "analysis_timestamp": 1758825278.4035258,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Evidence",
+            "type": "keyword"
+          },
+          {
+            "text": "extensive",
+            "type": "keyword"
+          },
+          {
+            "text": "horizontal",
+            "type": "keyword"
+          },
+          {
+            "text": "gene",
+            "type": "keyword"
+          },
+          {
+            "text": "transfer",
+            "type": "keyword"
+          },
+          {
+            "text": "from",
+            "type": "keyword"
+          },
+          {
+            "text": "draft",
+            "type": "keyword"
+          },
+          {
+            "text": "genome",
+            "type": "keyword"
+          },
+          {
+            "text": "tardigrade",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [
+          "personalized medicine",
+          "genomics",
+          "bioinformatics"
+        ],
+        "research_domain": "cell_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5018776/",
+      "publication_id": 48,
+      "title": "Evidence for extensive horizontal gene transfer from the draft genome of a tardigrade"
+    },
+    {
+      "analysis_timestamp": 1758825278.4039612,
+      "deep_analysis": {
+        "key_concepts": [
+          {
+            "text": "Reply",
+            "type": "keyword"
+          },
+          {
+            "text": "Bemm",
+            "type": "keyword"
+          },
+          {
+            "text": "Arakawa:",
+            "type": "keyword"
+          },
+          {
+            "text": "Identifying",
+            "type": "keyword"
+          },
+          {
+            "text": "foreign",
+            "type": "keyword"
+          },
+          {
+            "text": "genes",
+            "type": "keyword"
+          },
+          {
+            "text": "independent",
+            "type": "keyword"
+          },
+          {
+            "text": "Hypsibius",
+            "type": "keyword"
+          },
+          {
+            "text": "dujardini",
+            "type": "keyword"
+          },
+          {
+            "text": "genome",
+            "type": "keyword"
+          },
+          {
+            "text": "assemblies",
+            "type": "keyword"
+          }
+        ],
+        "methodology_hints": [
+          "molecular"
+        ],
+        "potential_applications": [],
+        "related_research_areas": [
+          "personalized medicine",
+          "genomics",
+          "bioinformatics"
+        ],
+        "research_domain": "cell_biology",
+        "research_significance": 0.0
+      },
+      "enhancement_note": "This demonstrates deep analysis capabilities. Full implementation would fetch complete paper content from PMC links.",
+      "pmc_link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4896697/",
+      "publication_id": 49,
+      "title": "Reply to Bemm et al. and Arakawa: Identifying foreign genes in independent Hypsibius dujardini genome assemblies"
+    }
+  ]
+}
